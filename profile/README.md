@@ -2,11 +2,11 @@
 
 **Before settlement, there is agreement.**
 
-BETT Labs develops Bitcoin-native infrastructure for peer coordination, verifiable agreements and conditional settlement.
+BETT Labs is the engineering and research organization focused on the development of BETT Protocol, experimental Bitcoin-native infrastructure for peer coordination, verifiable agreements and conditional settlement.
 
-Our work centers on **BETT Protocol**, an experimental protocol designed to help independent participants establish and authenticate shared contract terms before committing funds.
+Originally developed by BitBett, the commercial arm of the ecosystem, BETT Protocol is intended to serve as a technological foundation extending beyond any single commercial product.
 
-**BitBett** is our flagship product in development, built around this foundation.
+Our long-term vision is for BETT Labs to operate within a foundation-led ecosystem dedicated to protocol research, development and stewardship.
 
 ## Development
 
@@ -14,4 +14,4 @@ Local prototypes have demonstrated authenticated peer negotiation and agreement 
 
 BETT Protocol remains experimental and is not intended for production funds.
 
-[Website](https://bitbett.com) · [X](https://x.com/BitBettLabs)
+[BitBett](https://bitbett.com) · [Follow development on X](https://x.com/BitBettLabs)
